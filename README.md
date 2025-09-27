@@ -59,11 +59,15 @@ python main_sam.py \
   --sam-rho 0.05 \
   --sam-adaptive
 # Train RMT with SAM on multiple GPUs
+
 chmod +x launch_sam_multigpu.sh
+
 bash launch_sam_multigpu.sh
 
 # Train RMT with SADT on multiple GPUs
+
 chmod +x launch_sadt_multigpu.sh
+
 bash launch_sadt_multigpu.sh
 
 ##Train with Single GPU
@@ -81,7 +85,10 @@ python main_sadt.py \
   --sadt-aux-weight 0.5 \
   --sadt-temperature 4.0
 
-  Acknowledgements
+  ## Acknowledgements
+  
 	•	Inspired by Retentive Networks Meet Vision Transformers (RMT) (Fan et al, 2024)
+	
 	•	SAM from Sharpness-Aware Minimization (Foret et al., 2021)
+	
 	•	SADT from recent vision regularization works (Fahim & Boutellier, 2022)
