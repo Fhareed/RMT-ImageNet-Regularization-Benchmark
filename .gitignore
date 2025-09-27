@@ -1,0 +1,11 @@
+# Ignore large model checkpoints
+multigpu_sadt_results/
+multigpu_sam_results/
+checkpoints_RMT_T/
+
+# Ignore dataset archive
+ILSVRC2017_CLS-LOC.tar.gz
+
+# Bytecode and logs
+__pycache__/
+*.log
